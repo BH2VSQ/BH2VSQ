@@ -2,6 +2,6 @@
 
 <p align="left">
   <a href="https://github.com/BH2VSQ">
-    <img src="https://github-readme-stats-two-livid-28.vercel.app/api?username=BH2VSQ&show_icons=true&include_all_commits=true&theme=transparent&v=rank-a-20260928" alt="BH2VSQ's GitHub Stats" width="470"/>
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=BH2VSQ&show_icons=true&count_private=true&theme=transparent" alt="BH2VSQ's GitHub Stats" width="470"/>
   </a>
 </p>
